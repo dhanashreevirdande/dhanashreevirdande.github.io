@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhanashree Irdande — Computer Science &amp; Software Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Dhanashree Irdande — B.Tech Computer Science Engineering student, software developer, UI/UX designer, and AI-enabled builder."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-effects" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#top" class="brand">
+        <span class="brand-mark">DI</span>
+        <span class="brand-text">Dhanashree<span class="accent">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire / Connect</a>
+
+        <button
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="hero-status-text">Currently Interning (6 Months) · Open to Relocation</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I’m <span class="gradient-text">Dhanashree Irdande</span>
+        </h1>
+        <p class="hero-subtitle" id="hero-subtitle">
+          B.Tech Final Year Computer Science student crafting full-stack web applications, intuitive UI/UX experiences, and AI-assisted workflows.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            Explore Projects
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <button class="btn btn-secondary" id="copy-email-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copy-email-label">Copy Email</span>
+          </button>
+        </div>
+
+        <div class="hero-socials" id="hero-socials"></div>
+      </div>
+
+      <aside class="hero-card reveal" aria-label="Quick Profile Highlights">
+        <div class="card-header-bar">
+          <div class="window-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="mono-label">profile.snapshot</span>
+        </div>
+
+        <div class="profile-summary-grid">
+          <div class="metric-tile">
+            <span class="metric-value">9.07</span>
+            <span class="metric-label">B.Tech CGPA</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-value">6 Mos</span>
+            <span class="metric-label">Active Internship</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-value">4+</span>
+            <span class="metric-label">Key Projects</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-value">95.2%</span>
+            <span class="metric-label">SSC Score</span>
+          </div>
+        </div>
+
+        <div class="snapshot-details">
+          <div class="snapshot-row">
+            <span class="snapshot-key">Degree</span>
+            <span class="snapshot-val">B.Tech CSE (Class of 2027)</span>
+          </div>
+          <div class="snapshot-row">
+            <span class="snapshot-key">Location</span>
+            <span class="snapshot-val">Nagpur · Open to Relocation</span>
+          </div>
+          <div class="snapshot-row">
+            <span class="snapshot-key">Focus</span>
+            <span class="snapshot-val">Full-Stack · UI/UX · AI Workflows</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- About & Education -->
+    <section class="section container" id="about">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">01 / Background</span>
+        <h2 class="section-title">About &amp; Education</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass-card about-bio reveal">
+          <h3>Turning ideas into reliable software &amp; clean interfaces.</h3>
+          <p id="about-summary"></p>
+          <div class="about-highlights">
+            <div class="highlight-chip">
+              <strong>AI-Fluent Builder</strong>
+              <span>Claude.ai, ChatGPT &amp; Gemini AI for research &amp; productivity</span>
+            </div>
+            <div class="highlight-chip">
+              <strong>Design + Code</strong>
+              <span>Figma wireframing paired with React, TypeScript &amp; Java/Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card education-card reveal">
+          <h3 class="card-subtitle">Academic Timeline</h3>
+          <div class="edu-timeline" id="education-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section container" id="experience">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">02 / Experience</span>
+        <h2 class="section-title">Internships &amp; Industry Exposure</h2>
+        <p class="section-desc">Hands-on engineering experience across ongoing and completed internships.</p>
+      </div>
+
+      <div class="experience-timeline" id="experience-list"></div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section container" id="projects">
+      <div class="section-head section-head-split reveal">
+        <div>
+          <span class="section-eyebrow">03 / Selected Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-desc">Web applications, UI/UX case studies, and data-driven tools I’ve built.</p>
+        </div>
+
+        <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="web" type="button">Web &amp; Full-Stack</button>
+          <button class="filter-btn" data-filter="design" type="button">UI/UX</button>
+          <button class="filter-btn" data-filter="data" type="button">Python &amp; Data</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section container" id="skills">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">04 / Toolkit</span>
+        <h2 class="section-title">Technical Skills &amp; Core Strengths</h2>
+      </div>
+
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <!-- Achievements & Extracurriculars -->
+    <section class="section container" id="achievements">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">05 / Milestones</span>
+        <h2 class="section-title">Achievements, Certifications &amp; Leadership</h2>
+      </div>
+
+      <div class="bento-grid" id="achievements-grid"></div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="contact-wrapper glass-card reveal">
+        <div class="contact-info">
+          <span class="section-eyebrow">06 / Get in Touch</span>
+          <h2 class="section-title">Let’s build something impactful together.</h2>
+          <p class="section-desc">
+            I’m currently completing a 6-month internship and open to software engineering opportunities, collaborations, and relocation across India.
+          </p>
+
+          <div class="contact-methods" id="contact-methods"></div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="e.g., Recruiter or Teammate" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-email">Email Address</label>
+            <input type="email" id="sender-email" name="email" placeholder="you@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about the opportunity or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message via Email
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+          <p class="form-hint" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer container">
+    <p>&copy; <span id="footer-year"></span> Dhanashree Irdande. Crafted with clean HTML, CSS &amp; JavaScript.</p>
+    <a href="#top" class="back-to-top">Back to top &uarr;</a>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog glass-card">
+      <button class="modal-close icon-btn" id="modal-close-btn" type="button" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
