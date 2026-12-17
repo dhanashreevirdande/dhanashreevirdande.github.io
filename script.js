@@ -41,6 +41,27 @@
      Render Static & Dynamic Content
      ------------------------------------------------------------------------ */
   const renderProfile = () => {
+    const photoEl = document.getElementById("profile-photo");
+    const avatarRing = photoEl?.closest(".avatar-ring");
+    if (photoEl && avatarRing) {
+      if (profile.photo) {
+        photoEl.addEventListener("error", () => {
+          avatarRing.classList.add("is-fallback");
+        });
+        photoEl.addEventListener("load", () => {
+          avatarRing.classList.remove("is-fallback");
+        });
+        photoEl.src = profile.photo;
+      } else {
+        avatarRing.classList.add("is-fallback");
+      }
+    }
+
+    const cardRoleEl = document.getElementById("profile-card-role");
+    if (cardRoleEl && CURRENT_INTERNSHIP?.role) {
+      cardRoleEl.textContent = `${CURRENT_INTERNSHIP.role} · B.Tech CSE`;
+    }
+
     const summaryEl = document.getElementById("about-summary");
     if (summaryEl) summaryEl.textContent = profile.summary;
 
