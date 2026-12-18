@@ -109,9 +109,9 @@ const PORTFOLIO_DATA = {
       highlights: [
         "Designed responsive UI components to present multi-indicator environmental metrics clearly.",
         "Structured static environmental JSON datasets for fast client-side filtering and exploration.",
-        "Collaborated in a team workflow using GitHub and Vite + React + TypeScript."
+        "Collaborated in a team workflow using GitHub and JavaScript."
       ],
-      technologies: ["React.js", "TypeScript", "JavaScript", "Vite", "Static JSON Data", "GitHub"],
+      technologies: ["JavaScript", "Static JSON Data", "GitHub"],
       repoUrl: "https://github.com/dhanashreevirdande",
       liveUrl: ""
     },
@@ -158,11 +158,11 @@ const PORTFOLIO_DATA = {
   skills: [
     {
       title: "Programming Languages",
-      items: ["Java", "Python", "C", "C++", "JavaScript", "TypeScript", "SQL", "PHP"]
+      items: ["Java", "Python", "C", "C++", "JavaScript", "SQL", "PHP"]
     },
     {
       title: "Web, Backend & Frameworks",
-      items: ["React.js", "Vite", "Django", "HTML5", "CSS3", "Servlets & JDBC", "MySQL", "Apache Tomcat", "Beautiful Soup", "REST APIs"]
+      items: ["Django", "HTML5", "CSS", "Servlets & JDBC", "MySQL", "Apache Tomcat", "Beautiful Soup", "REST APIs"]
     },
     {
       title: "AI & Productivity Tools",
