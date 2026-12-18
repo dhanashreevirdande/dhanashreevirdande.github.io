@@ -44,7 +44,7 @@ const NEXUS_PROJECT = {
 const PORTFOLIO_DATA = {
   profile: {
     name: "Dhanashree Irdande",
-    photo: "profile.jpg",
+    photo: "assets/passport.png",
     email: "dhanashreevirdande@gmail.com",
     phone: "+91 7219620374",
     location: "Nagpur, Open to relocation",

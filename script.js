@@ -44,14 +44,29 @@
     const photoEl = document.getElementById("profile-photo");
     const avatarRing = photoEl?.closest(".avatar-ring");
     if (photoEl && avatarRing) {
-      if (profile.photo) {
-        photoEl.addEventListener("error", () => {
+      const candidates = [profile.photo, "passport.png"].filter(Boolean);
+      let candidateIndex = 0;
+
+      const tryNextPhoto = () => {
+        candidateIndex += 1;
+        if (candidateIndex < candidates.length) {
+          photoEl.src = candidates[candidateIndex];
+        } else {
           avatarRing.classList.add("is-fallback");
-        });
-        photoEl.addEventListener("load", () => {
-          avatarRing.classList.remove("is-fallback");
-        });
-        photoEl.src = profile.photo;
+        }
+      };
+
+      photoEl.addEventListener("error", tryNextPhoto);
+      photoEl.addEventListener("load", () => {
+        avatarRing.classList.remove("is-fallback");
+      });
+
+      if (candidates.length > 0) {
+        if (photoEl.getAttribute("src") !== candidates[0]) {
+          photoEl.src = candidates[0];
+        } else if (photoEl.complete && photoEl.naturalWidth === 0) {
+          tryNextPhoto();
+        }
       } else {
         avatarRing.classList.add("is-fallback");
       }
