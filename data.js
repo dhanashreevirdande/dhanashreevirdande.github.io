@@ -13,11 +13,11 @@ const CURRENT_INTERNSHIP = {
   isCurrent: true,
   isPlaceholder: false,
   bullets: [
-    "Working as a Software Developer Intern, gaining hands-on experience in software development and Industrial IoT solutions through dashboard development, data visualization, and software-based monitoring systems.",
-    "Working with industrial IoT-based software solutions, dashboard development, and customization.",
-    "Understanding device data communication, monitoring, and practical software development workflows with team collaboration."
+    "Working as a Software Developer Intern, gaining hands-on experience in system app development, dashboard development, data visualization, and software-based monitoring systems.",
+    "Building and customizing interactive dashboards, system applications, and real-time data visualizations.",
+    "Understanding device data communication, monitoring systems, and practical software development workflows with team collaboration."
   ],
-  technologies: ["Industrial IoT", "Dashboard Development", "Data Visualization", "Monitoring Systems", "Team Collaboration"]
+  technologies: ["Dashboard Development", "System App Development", "Monitoring Systems", "Data Visualization", "Team Collaboration"]
 };
 
 const NEXUS_PROJECT = {
