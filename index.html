@@ -120,53 +120,57 @@
           <span class="mono-label">profile.snapshot</span>
         </div>
 
-        <div class="profile-identity">
-          <div class="avatar-ring">
-            <img
-              id="profile-photo"
-              src="assets/passport.png"
-              alt="Dhanashree Irdande"
-              class="profile-avatar"
-            />
-            <span class="avatar-fallback" id="avatar-fallback" aria-hidden="true">DI</span>
+        <div class="snapshot-split">
+          <div class="snapshot-photo-col">
+            <div class="avatar-ring">
+              <img
+                id="profile-photo"
+                src="assets/passport.png"
+                alt="Dhanashree Irdande"
+                class="profile-avatar"
+              />
+              <span class="avatar-fallback" id="avatar-fallback" aria-hidden="true">DI</span>
+            </div>
+            <div class="profile-identity-meta">
+              <h2 class="profile-card-name">Dhanashree Irdande</h2>
+              <p class="profile-card-role" id="profile-card-role">Software Developer Intern · B.Tech CSE</p>
+            </div>
           </div>
-          <div class="profile-identity-meta">
-            <h2 class="profile-card-name">Dhanashree Irdande</h2>
-            <p class="profile-card-role" id="profile-card-role">Software Developer Intern · B.Tech CSE</p>
-          </div>
-        </div>
 
-        <div class="profile-summary-grid">
-          <div class="metric-tile">
-            <span class="metric-value">9.07</span>
-            <span class="metric-label">B.Tech CGPA</span>
-          </div>
-          <div class="metric-tile">
-            <span class="metric-value">6 Mos</span>
-            <span class="metric-label">Active Internship</span>
-          </div>
-          <div class="metric-tile">
-            <span class="metric-value">4+</span>
-            <span class="metric-label">Key Projects</span>
-          </div>
-          <div class="metric-tile">
-            <span class="metric-value">95.2%</span>
-            <span class="metric-label">SSC Score</span>
-          </div>
-        </div>
+          <div class="snapshot-info-col">
+            <div class="profile-summary-grid">
+              <div class="metric-tile">
+                <span class="metric-value">9.07</span>
+                <span class="metric-label">B.Tech CGPA</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-value">6 Mos</span>
+                <span class="metric-label">Active Internship</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-value">4+</span>
+                <span class="metric-label">Key Projects</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-value">95.2%</span>
+                <span class="metric-label">SSC Score</span>
+              </div>
+            </div>
 
-        <div class="snapshot-details">
-          <div class="snapshot-row">
-            <span class="snapshot-key">Degree</span>
-            <span class="snapshot-val">B.Tech CSE (Class of 2027)</span>
-          </div>
-          <div class="snapshot-row">
-            <span class="snapshot-key">Location</span>
-            <span class="snapshot-val">Nagpur · Open to Relocation</span>
-          </div>
-          <div class="snapshot-row">
-            <span class="snapshot-key">Focus</span>
-            <span class="snapshot-val">Full-Stack · UI/UX · AI Workflows</span>
+            <div class="snapshot-details">
+              <div class="snapshot-row">
+                <span class="snapshot-key">Degree</span>
+                <span class="snapshot-val">B.Tech CSE (Class of 2027)</span>
+              </div>
+              <div class="snapshot-row">
+                <span class="snapshot-key">Location</span>
+                <span class="snapshot-val">Nagpur · Open to Relocation</span>
+              </div>
+              <div class="snapshot-row">
+                <span class="snapshot-key">Focus</span>
+                <span class="snapshot-val">Full-Stack · UI/UX · AI Workflows</span>
+              </div>
+            </div>
           </div>
         </div>
       </aside>
@@ -279,8 +283,8 @@
             <label for="sender-message">Message</label>
             <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about the opportunity or project..." required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            Send Message via Email
+          <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+            <span id="contact-submit-label">Send Message</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
               <line x1="22" y1="2" x2="11" y2="13"></line>
               <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>

@@ -106,12 +106,6 @@
           </svg>
           GitHub
         </a>
-        <a class="social-chip" href="tel:${escapeHtml(profile.phone.replace(/\s+/g, ""))}">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-          </svg>
-          ${escapeHtml(profile.phone)}
-        </a>
       `;
     }
 
@@ -122,13 +116,6 @@
           <div>
             <div class="contact-label">Email</div>
             <div class="contact-value">${escapeHtml(profile.email)}</div>
-          </div>
-          <span class="mono-label">&nearr;</span>
-        </a>
-        <a class="contact-item" href="tel:${escapeHtml(profile.phone.replace(/\s+/g, ""))}">
-          <div>
-            <div class="contact-label">Phone</div>
-            <div class="contact-value">${escapeHtml(profile.phone)}</div>
           </div>
           <span class="mono-label">&nearr;</span>
         </a>
@@ -415,24 +402,85 @@
   const initContactForm = () => {
     const form = document.getElementById("contact-form");
     const feedback = document.getElementById("form-feedback");
+    const submitBtn = document.getElementById("contact-submit-btn");
+    const submitLabel = document.getElementById("contact-submit-label");
     if (!form) return;
 
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const name = document.getElementById("sender-name")?.value.trim() || "";
-      const senderEmail = document.getElementById("sender-email")?.value.trim() || "";
-      const message = document.getElementById("sender-message")?.value.trim() || "";
-
+    const openMailtoFallback = (name, senderEmail, message) => {
       const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
       const body = encodeURIComponent(
         `Hi Dhanashree,\n\n${message}\n\nFrom: ${name}\nEmail: ${senderEmail}`
       );
-
       window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
+    };
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const name = document.getElementById("sender-name")?.value.trim() || "";
+      const senderEmail = document.getElementById("sender-email")?.value.trim() || "";
+      const message = document.getElementById("sender-message")?.value.trim() || "";
+      if (!name || !senderEmail || !message) return;
+
       if (feedback) {
-        feedback.textContent = "Opening your default email client with a pre-filled draft.";
+        feedback.classList.remove("is-error");
+        feedback.textContent = "";
       }
-      showToast("Email draft ready!");
+
+      if (window.location.protocol === "file:") {
+        openMailtoFallback(name, senderEmail, message);
+        form.reset();
+        if (feedback) {
+          feedback.textContent = "Opened your email app with the message and cleared the form.";
+        }
+        showToast("Email draft ready!");
+        return;
+      }
+
+      if (submitBtn) submitBtn.disabled = true;
+      if (submitLabel) submitLabel.textContent = "Sending...";
+
+      try {
+        const res = await fetch(
+          `https://formsubmit.co/ajax/${encodeURIComponent(profile.email)}`,
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json"
+            },
+            body: JSON.stringify({
+              name,
+              email: senderEmail,
+              message,
+              _subject: `Portfolio Message from ${name}`,
+              _replyto: senderEmail,
+              _template: "table"
+            })
+          }
+        );
+
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || data.success === "false" || data.success === false) {
+          throw new Error(data.message || "Unable to send right now.");
+        }
+
+        form.reset();
+        if (feedback) {
+          feedback.textContent = "Message sent! Thank you — I will get back to you soon.";
+        }
+        showToast("Message sent to Dhanashree!");
+      } catch (err) {
+        openMailtoFallback(name, senderEmail, message);
+        form.reset();
+        if (feedback) {
+          feedback.textContent =
+            "Direct delivery is unavailable right now — opened your email app instead.";
+        }
+        showToast("Opened email app as fallback");
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+        if (submitLabel) submitLabel.textContent = "Send Message";
+      }
     });
   };
 

@@ -46,7 +46,6 @@ const PORTFOLIO_DATA = {
     name: "Dhanashree Irdande",
     photo: "assets/passport.png",
     email: "dhanashreevirdande@gmail.com",
-    phone: "+91 7219620374",
     location: "Nagpur, Open to relocation",
     linkedin: "https://www.linkedin.com/in/dhanashree-irdande",
     linkedinLabel: "linkedin.com/in/dhanashree-irdande",
