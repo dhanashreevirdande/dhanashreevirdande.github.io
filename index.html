@@ -26,6 +26,7 @@
 
   <!-- Navigation -->
   <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
     <nav class="nav container" aria-label="Primary Navigation">
       <a href="#top" class="brand">
         <span class="brand-mark">DI</span>
@@ -189,11 +190,27 @@
           <p id="about-summary"></p>
           <div class="about-highlights">
             <div class="highlight-chip">
-              <strong>AI-Fluent Builder</strong>
+              <div class="highlight-chip-head">
+                <span class="mini-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"></path>
+                    <path d="M19 15l1 2.4L22.4 18.4 20 19.4 19 21.8 18 19.4 15.6 18.4 18 17.4 19 15z"></path>
+                  </svg>
+                </span>
+                <strong>AI-Fluent Builder</strong>
+              </div>
               <span>Claude.ai, ChatGPT &amp; Gemini AI for research &amp; productivity</span>
             </div>
             <div class="highlight-chip">
-              <strong>Design + Code</strong>
+              <div class="highlight-chip-head">
+                <span class="mini-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+                <strong>Design + Code</strong>
+              </div>
               <span>Figma wireframing paired with HTML, CSS, JavaScript &amp; Java/Python</span>
             </div>
           </div>
